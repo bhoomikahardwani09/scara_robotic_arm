@@ -1,0 +1,21 @@
+01:54:16 **** Incremental Build of configuration Debug for project servo_control ****
+make -j20 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:151:41: warning: this 'while' clause does not guard... [-Wmisleading-indentation]
+  151 |                                         while(HAL_UART_Transmit_IT(&huart1, msg_buffer, strlen((char*)msg_buffer)) != HAL_OK);
+      |                                         ^~~~~
+../Core/Src/main.c:152:49: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'while'
+  152 |                                                 state = STATE_MOVING_ARM;
+      |                                                 ^~~~~
+arm-none-eabi-gcc -o "servo_control.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/bhoomika/Desktop/Roboti_Arm_STM_Control/servo_control/STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="servo_control.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: servo_control.elf
+ 
+arm-none-eabi-size  servo_control.elf 
+arm-none-eabi-objdump -h -S servo_control.elf  > "servo_control.list"
+   text	   data	    bss	    dec	    hex	filename
+  40332	    468	   2412	  43212	   a8cc	servo_control.elf
+Finished building: default.size.stdout
+ 
+Finished building: servo_control.list
+ 

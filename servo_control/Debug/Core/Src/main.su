@@ -1,0 +1,13 @@
+../Core/Src/main.c:77:5:main	8	static
+../Core/Src/main.c:201:6:SystemClockConfig	96	static
+../Core/Src/main.c:299:6:TIM2_Init	40	static
+../Core/Src/main.c:343:6:UART1_Init	8	static
+../Core/Src/main.c:358:6:GPIO_Init	56	static
+../Core/Src/main.c:379:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/main.c:400:6:HAL_TIM_PeriodElapsedCallback	72	static
+../Core/Src/main.c:514:6:Compute_RX_Angles	16	static
+../Core/Src/main.c:542:6:PWM_Driver_Update	24	static
+../Core/Src/main.c:571:6:Plan_Servo_Move	24	static
+../Core/Src/main.c:581:6:Plan_Stepper_Move	16	static
+../Core/Src/main.c:611:6:Calculate_IK	104	static
+../Core/Src/main.c:718:6:Error_Handler	4	static

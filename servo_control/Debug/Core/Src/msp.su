@@ -1,0 +1,5 @@
+../Core/Src/msp.c:11:6:HAL_MspInit	8	static
+../Core/Src/msp.c:27:6:HAL_TIM_Base_MspInit	40	static
+../Core/Src/msp.c:50:6:HAL_TIM_PWM_MspInit	48	static
+../Core/Src/msp.c:83:6:HAL_TIM_MspPostInit	48	static
+../Core/Src/msp.c:130:6:HAL_UART_MspInit	48	static
